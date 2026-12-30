@@ -19,6 +19,8 @@ One match: the `admin` account had 5 failed logins starting at 08:10:12, then a 
 
 MITRE ATT&CK: T1110 (Brute Force)
 
+![Splunk detection result](Screenshot%202026-12-30%20223138.png)
+
 ## Limitations
 
 This does not limit the time window or require all failures to come before the success.
